@@ -4,7 +4,7 @@
 <img src="https://user-images.githubusercontent.com/112855878/189308439-c4e9f764-4a5e-42db-a68c-f861143bb2eb.png" width="29%">
 <img src="https://user-images.githubusercontent.com/112855878/189308451-4cad62bb-6d8d-4932-9d0f-8b2af3a9fad7.png" width="29%">
 
-Visuele hiërarchie voor de 8 schetsen die ik heb:
+**Visuele hiërarchie voor de 8 schetsen die ik heb:**
 1. Gebruik van grootte naam en positie (in het midden).
 2. Witruimte, kleurcontrast voor de knop en grootte van de tekst.
 3. Positie tekst + knop, kleurcontrast voor de knop en background van de tekst.
@@ -14,6 +14,6 @@ Visuele hiërarchie voor de 8 schetsen die ik heb:
 7. tekst en knoppen in het midden, knoppen opvallend door contrast.
 8. Foto en titel in het midden, foto en titel even groot. Knop rechtsboven met contrast.
 
-Tips: Maak gebruik van 3 of 8. Gebruik bij 8 ronde knoppen (samenhang), naam mag groter misschien een "pijl-button" ipv een normale knop met een kleur. 
+**Tips:** Maak gebruik van 3 of 8. Gebruik bij 8 ronde knoppen (samenhang), naam mag groter misschien een "pijl-button" ipv een normale knop met een kleur. 
 
-Tops: 3 en 8 waren het mooiste van de 8 schetsen. Goed gebruik gemaakt van visuele hiërarchie.
+**Tops:** 3 en 8 waren het mooiste van de 8 schetsen. Goed gebruik gemaakt van visuele hiërarchie.
