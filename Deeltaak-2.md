@@ -3,10 +3,10 @@
 <img src="https://user-images.githubusercontent.com/112855878/189308451-4cad62bb-6d8d-4932-9d0f-8b2af3a9fad7.png" width="29%">
 
 Visuele hiërarchie voor de 8 schetsen die ik heb:
-1. Gebruik van Grootte naam en positie (in het midden).
+1. Gebruik van grootte naam en positie (in het midden).
 2. Witruimte, kleurcontrast voor de knop en grootte van de tekst.
 3. Positie tekst + knop, kleurcontrast voor de knop en background van de tekst.
-4. Positie foto, grootte foto, terugknop links boven met kleurcontrast. 
+4. Positie foto, grootte foto, terugknop linksboven met kleurcontrast. 
 5. Grootte van de tekst, tekst in het midden (positie), background color voor de titel (contrast) en subtekst kleiner dan de titel. 
 6. knoppen rechtsboven met een opvallende kleur (contrast), tekst en foto even groot in het midden (positie en grootte) 
 7. tekst en knoppen in het midden, knoppen opvallend door contrast.
