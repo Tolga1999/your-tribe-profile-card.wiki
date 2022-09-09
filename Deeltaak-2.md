@@ -12,9 +12,10 @@
 5. Grootte van de tekst, tekst in het midden (positie), background color voor de titel (contrast) en subtekst kleiner dan de titel. 
 6. knoppen rechtsboven met een opvallende kleur (contrast), tekst en foto even groot in het midden (positie en grootte) 
 7. tekst en knoppen in het midden, knoppen opvallend door contrast.
-
-**8. Foto en titel in het midden, foto en titel even groot. Knop rechtsboven met contrast.**
+8. Foto en titel in het midden, foto en titel even groot. Knop rechtsboven met contrast.
 
 **Tips:** Maak gebruik van 3 of 8. Gebruik bij 8 ronde knoppen (samenhang), naam mag groter misschien een "pijl-button" ipv een normale knop met een kleur. 
 
 **Tops:** 3 en 8 waren het mooiste van de 8 schetsen. Goed gebruik gemaakt van visuele hiërarchie.
+
+**Ik heb uiteindelijk gekozen voor schets 8 voor mijn versie 2 visitekaartje**
