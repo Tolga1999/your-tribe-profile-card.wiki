@@ -3,8 +3,8 @@
 Ik heb gebruik gemaakt van de volgende selectoren en properties:
 
 **selectoren:**
-- article (specifiek element). Ik heb bijvoorbeeld article als selector gebruikt om mijn gehele visitekaartje aan te passen.
 - header (specifiek element). Ik heb gebruik gemaakt van header om alle inleidende content vorm te geven, dus ook alles wat mogelijk buiten mijn visitekaartje wordt toegevoegd.
+- .textAboutMyself (class element). Ik heb gebruik gemaakt van een class element om de grootte van de tekst, breedte, padding en positie te wijzigen.
 
 **properties:**
 - background-color. Ik heb gebruik gemaakt van background-color om bijvoorbeeld de kleur van mijn <article> aan te passe naar een kleur binnen mijn palette.
